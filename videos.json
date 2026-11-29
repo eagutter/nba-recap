@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-11-28T16:48:52+00:00",
+  "updated_at": "2026-11-29T03:41:21+00:00",
   "videos": [
+    {
+      "id": "3ZmE-Y-u5Yo",
+      "title": "Game Recap: Magic 116, Wizards 91 (Nov. 28)",
+      "published": "2026-11-29T02:38:24Z"
+    },
     {
       "id": "ddzK7_HAN8A",
       "title": "Game Recap: Trail Blazers 116, Warriors 94 (Nov. 27)",
@@ -928,7 +933,7 @@
     "uploads_playlist_id": "UUWJ2lWNubArHWmf3FIHbfcQ",
     "recap_playlist_id": "PLaMWIRum7wA0",
     "season": "2026-27",
-    "checked_at": "2026-11-27T23:24:18+00:00",
+    "checked_at": "2026-11-29T03:41:21+00:00",
     "backfill_at": null
   },
   "nightly_updated_at": "2026-11-28T07:37:32+00:00"
