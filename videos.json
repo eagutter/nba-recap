@@ -1,7 +1,27 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-11-29T03:41:21+00:00",
+  "updated_at": "2026-11-29T13:14:41+00:00",
   "videos": [
+    {
+      "id": "EhwTqC3li5E",
+      "title": "Game Recap: Rockets 131, 76ers 93 (Nov. 28)",
+      "published": "2026-11-29T06:06:27Z"
+    },
+    {
+      "id": "KgGrngAW06g",
+      "title": "Game Recap: Bulls 108, Pacers 107 (Nov. 28)",
+      "published": "2026-11-29T06:04:55Z"
+    },
+    {
+      "id": "eAL7k1Uq9CQ",
+      "title": "Game Recap: Bucks 119, Thunder 111 (Nov. 28)",
+      "published": "2026-11-29T06:03:04Z"
+    },
+    {
+      "id": "CBzqeevWMNI",
+      "title": "Game Recap: Nets 118, Hornets 116 (Nov. 28)",
+      "published": "2026-11-29T05:49:23Z"
+    },
     {
       "id": "3ZmE-Y-u5Yo",
       "title": "Game Recap: Magic 116, Wizards 91 (Nov. 28)",
@@ -801,23 +821,18 @@
       "id": "5P980iTjjlE",
       "title": "Game Recap: Celtics 119, Hornets 80 (Nov. 6)",
       "published": "2026-11-07T03:23:43Z"
-    },
-    {
-      "id": "g5_wS-tqt08",
-      "title": "Game Recap: Warriors 120, Heat 100",
-      "published": "2026-11-06T08:01:00Z"
-    },
-    {
-      "id": "6vymz-1wRHI",
-      "title": "Game Recap: Suns 117, Magic 104",
-      "published": "2026-11-06T07:10:02Z"
     }
   ],
   "channel_cache": {
     "uploads_playlist_id": "UULd4dSmXdrJykO_hgOzbfPw",
-    "checked_at": "2026-11-28T07:37:32+00:00"
+    "checked_at": "2026-11-29T13:14:41+00:00"
   },
   "nightly_recaps": {
+    "2026-11-28": {
+      "id": "Lmj7rL7-Xzk",
+      "title": "NBA's Nightly Recap | November 28, 2026",
+      "published": "2026-11-29T06:40:11Z"
+    },
     "2026-11-27": {
       "id": "WR7bu4PP1hs",
       "title": "NBA's Nightly Recap | November 27, 2026",
@@ -922,11 +937,6 @@
       "id": "xb5bhJQE6vw",
       "title": "NBA's Nightly Recap | November 6, 2026",
       "published": "2026-11-07T08:16:14Z"
-    },
-    "2026-11-05": {
-      "id": "SZMSvEkxtMs",
-      "title": "NBA's Nightly Recap | November 5, 2026",
-      "published": "2026-11-06T08:33:52Z"
     }
   },
   "nba_channel_cache": {
@@ -936,5 +946,5 @@
     "checked_at": "2026-11-29T03:41:21+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-11-28T07:37:32+00:00"
+  "nightly_updated_at": "2026-11-29T13:14:41+00:00"
 }
