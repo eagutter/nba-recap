@@ -1,7 +1,17 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-11-30T03:21:51+00:00",
+  "updated_at": "2026-11-30T12:33:32+00:00",
   "videos": [
+    {
+      "id": "1Cmpa2svKSc",
+      "title": "Game Recap: Warriors 105, Clippers 103 (Nov. 29)",
+      "published": "2026-11-30T06:09:39Z"
+    },
+    {
+      "id": "QMztG50_owE",
+      "title": "Game Recap: Timberwolves 116, Kings 98  (Nov. 29)",
+      "published": "2026-11-30T06:09:36Z"
+    },
     {
       "id": "EFrXkShm3Vo",
       "title": "Game Recap: Heat 124, Cavaliers 119 (Nov. 29)",
@@ -816,51 +826,6 @@
       "id": "gJlywCBLhUQ",
       "title": "Game Recap: Nuggets 114, Pacers 102 (Nov. 7)",
       "published": "2026-11-08T02:10:37Z"
-    },
-    {
-      "id": "S0ppBRXgu9M",
-      "title": "Game Recap: Lakers 124, Trail Blazers 118 (Nov. 6)",
-      "published": "2026-11-07T07:35:59Z"
-    },
-    {
-      "id": "wojRo2bNOLA",
-      "title": "Game Recap: Spurs 124, Kings 109 (Nov. 6)",
-      "published": "2026-11-07T06:44:44Z"
-    },
-    {
-      "id": "2R8ipK-UjIc",
-      "title": "Game Recap: Raptors 121, Bucks 107 (Nov. 6)",
-      "published": "2026-11-07T06:02:58Z"
-    },
-    {
-      "id": "yqQplk34t18",
-      "title": "Game Recap: Timberwolves 115, Pelicans 109 (Nov. 6)",
-      "published": "2026-11-07T05:16:45Z"
-    },
-    {
-      "id": "VZWeR6bFbp4",
-      "title": "Game Recap: Hawks 139, Wizards 132 (Nov. 6)",
-      "published": "2026-11-07T04:58:22Z"
-    },
-    {
-      "id": "JG-vIiZjPHE",
-      "title": "Game Recap: Thunder 128, Grizzlies 97 (Nov. 6)",
-      "published": "2026-11-07T04:47:32Z"
-    },
-    {
-      "id": "QGPBkGtTU5E",
-      "title": "Game Recap: Jazz 112, Mavericks 100 (Nov. 6)",
-      "published": "2026-11-07T04:42:20Z"
-    },
-    {
-      "id": "2kpBpwwqTFo",
-      "title": "Game Recap: Cavaliers 119, 76ers 95 (Nov. 6)",
-      "published": "2026-11-07T04:39:26Z"
-    },
-    {
-      "id": "5P980iTjjlE",
-      "title": "Game Recap: Celtics 119, Hornets 80 (Nov. 6)",
-      "published": "2026-11-07T03:23:43Z"
     }
   ],
   "channel_cache": {
@@ -868,6 +833,11 @@
     "checked_at": "2026-11-29T13:14:41+00:00"
   },
   "nightly_recaps": {
+    "2026-11-29": {
+      "id": "jq4DmOx0yQw",
+      "title": "NBA's Nightly Recap | November 29, 2026",
+      "published": "2026-11-30T05:49:21Z"
+    },
     "2026-11-28": {
       "id": "Lmj7rL7-Xzk",
       "title": "NBA's Nightly Recap | November 28, 2026",
@@ -972,19 +942,14 @@
       "id": "NAotzr5y2SI",
       "title": "NBA's Nightly Recap | November 7, 2026",
       "published": "2026-11-08T07:23:02Z"
-    },
-    "2026-11-06": {
-      "id": "xb5bhJQE6vw",
-      "title": "NBA's Nightly Recap | November 6, 2026",
-      "published": "2026-11-07T08:16:14Z"
     }
   },
   "nba_channel_cache": {
     "uploads_playlist_id": "UUWJ2lWNubArHWmf3FIHbfcQ",
     "recap_playlist_id": "PLaMWIRum7wA0",
     "season": "2026-27",
-    "checked_at": "2026-11-29T03:41:21+00:00",
+    "checked_at": "2026-11-30T12:33:32+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-11-29T13:14:41+00:00"
+  "nightly_updated_at": "2026-11-30T12:33:32+00:00"
 }
