@@ -1,7 +1,17 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-01T03:01:02+00:00",
+  "updated_at": "2026-12-01T05:01:01+00:00",
   "videos": [
+    {
+      "id": "Ui69vNQEbPQ",
+      "title": "Game Recap: Pistons 112, Nuggets 99 (Nov. 30)",
+      "published": "2026-12-01T04:02:23Z"
+    },
+    {
+      "id": "Fufdl7iMdRY",
+      "title": "Game Recap: Hornets 115, Wizards 103 (Nov. 30)",
+      "published": "2026-12-01T04:01:36Z"
+    },
     {
       "id": "1Cmpa2svKSc",
       "title": "Game Recap: Warriors 105, Clippers 103 (Nov. 29)",
@@ -816,11 +826,6 @@
       "id": "Ckg_AT9sfG4",
       "title": "Game Recap: Knicks 109, Cavaliers 97 (Nov. 7)",
       "published": "2026-11-08T05:27:01Z"
-    },
-    {
-      "id": "8aZMEsZy7f0",
-      "title": "Game Recap: Hawks 124, Nets 121 (Nov. 7)",
-      "published": "2026-11-08T04:27:49Z"
     }
   ],
   "channel_cache": {
@@ -932,11 +937,6 @@
       "id": "lZ6E7rE7mpw",
       "title": "NBA's Nightly Recap | November 8, 2026",
       "published": "2026-11-09T06:40:34Z"
-    },
-    "2026-11-07": {
-      "id": "NAotzr5y2SI",
-      "title": "NBA's Nightly Recap | November 7, 2026",
-      "published": "2026-11-08T07:23:02Z"
     }
   },
   "nba_channel_cache": {
@@ -946,5 +946,5 @@
     "checked_at": "2026-11-30T12:33:32+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-11-30T12:33:32+00:00"
+  "nightly_updated_at": "2026-12-01T05:01:01+00:00"
 }
