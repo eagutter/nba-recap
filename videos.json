@@ -1,7 +1,22 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-01T06:00:58+00:00",
+  "updated_at": "2026-12-01T08:01:01+00:00",
   "videos": [
+    {
+      "id": "iZB9cyB0DQ4",
+      "title": "Game Recap: Thunder 109, Nets 101 (Nov. 30)",
+      "published": "2026-12-01T07:52:51Z"
+    },
+    {
+      "id": "faJ_1uiycN4",
+      "title": "Game Recap: Pelicans 113, Kings 105 (Nov. 30)",
+      "published": "2026-12-01T07:37:23Z"
+    },
+    {
+      "id": "xUuBaRH7y1A",
+      "title": "Game Recap: Rockets 110, Lakers 105 (Nov. 30)",
+      "published": "2026-12-01T07:37:19Z"
+    },
     {
       "id": "mB5QalPUWM4",
       "title": "Game Recap: Celtics 125, Mavericks 101 (Nov. 30)",
@@ -811,26 +826,6 @@
       "id": "pqGeSyjSgVY",
       "title": "Game Recap: 76ers 127, Bulls 121 (Nov. 8)",
       "published": "2026-11-09T00:22:52Z"
-    },
-    {
-      "id": "avmUWP6JNY4",
-      "title": "Game Recap: Spurs 125, Trail Blazers 103 (Nov. 7)",
-      "published": "2026-11-08T07:47:32Z"
-    },
-    {
-      "id": "Ke0gVCBKZD0",
-      "title": "Game Recap: Warriors 126, Magic 119 (Nov. 7)",
-      "published": "2026-11-08T07:43:22Z"
-    },
-    {
-      "id": "yZin8FioOMs",
-      "title": "Game Recap: Thunder 114, Wizards 75 (Nov. 7)",
-      "published": "2026-11-08T07:09:30Z"
-    },
-    {
-      "id": "6MzoZWZ4NYY",
-      "title": "Game Recap: Suns 102, Rockets 99 (Nov. 7)",
-      "published": "2026-11-08T07:07:00Z"
     }
   ],
   "channel_cache": {
@@ -838,6 +833,11 @@
     "checked_at": "2026-11-30T14:01:06+00:00"
   },
   "nightly_recaps": {
+    "2026-11-30": {
+      "id": "HUg3uxNP3k8",
+      "title": "NBA's Nightly Recap | November 30, 2026",
+      "published": "2026-12-01T07:36:45Z"
+    },
     "2026-11-29": {
       "id": "jq4DmOx0yQw",
       "title": "NBA's Nightly Recap | November 29, 2026",
@@ -951,5 +951,5 @@
     "checked_at": "2026-11-30T12:33:32+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-01T05:01:01+00:00"
+  "nightly_updated_at": "2026-12-01T08:01:01+00:00"
 }
