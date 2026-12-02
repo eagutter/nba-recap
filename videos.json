@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-02T04:00:59+00:00",
+  "updated_at": "2026-12-02T05:00:59+00:00",
   "videos": [
     {
       "id": "C985ViyxAQs",
@@ -806,11 +806,6 @@
       "id": "a8uStP5KNpk",
       "title": "Game Recap: Heat 114, Kings 108 (Nov. 8)",
       "published": "2026-11-09T06:31:08Z"
-    },
-    {
-      "id": "5Du80Dmc8ws",
-      "title": "Game Recap: Mavericks 130, Nets 93 (Nov. 8)",
-      "published": "2026-11-09T04:37:14Z"
     }
   ],
   "channel_cache": {
@@ -922,11 +917,6 @@
       "id": "ETVUBCD7-Bk",
       "title": "NBA's Nightly Recap | November 9, 2026",
       "published": "2026-11-10T07:38:59Z"
-    },
-    "2026-11-08": {
-      "id": "lZ6E7rE7mpw",
-      "title": "NBA's Nightly Recap | November 8, 2026",
-      "published": "2026-11-09T06:40:34Z"
     }
   },
   "nba_channel_cache": {
@@ -936,5 +926,5 @@
     "checked_at": "2026-12-01T13:01:04+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-01T08:01:01+00:00"
+  "nightly_updated_at": "2026-12-02T05:00:59+00:00"
 }
