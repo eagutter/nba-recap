@@ -1,7 +1,22 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-02T07:00:59+00:00",
+  "updated_at": "2026-12-02T09:01:01+00:00",
   "videos": [
+    {
+      "id": "0NrDcbZrOfA",
+      "title": "Game Recap: Jazz 114, Warriors 110 (Dec. 1)",
+      "published": "2026-12-02T08:04:00Z"
+    },
+    {
+      "id": "H2b9G5EaJNk",
+      "title": "Game Recap: Timberwolves 113, Trail Blazers 104 (Dec. 1)",
+      "published": "2026-12-02T08:02:43Z"
+    },
+    {
+      "id": "pxJCH5Of-_M",
+      "title": "Game Recap: Clippers 104, Suns 94 (Dec. 1)",
+      "published": "2026-12-02T08:01:58Z"
+    },
     {
       "id": "Fo3alW9M0Cc",
       "title": "Game Recap: Bulls 123, Knicks 117 (Dec. 1)",
@@ -818,6 +833,11 @@
     "checked_at": "2026-12-01T15:01:13+00:00"
   },
   "nightly_recaps": {
+    "2026-12-01": {
+      "id": "uGQFpwMRjG0",
+      "title": "NBA's Nightly Recap | December 1, 2026",
+      "published": "2026-12-02T08:24:53Z"
+    },
     "2026-11-30": {
       "id": "HUg3uxNP3k8",
       "title": "NBA's Nightly Recap | November 30, 2026",
@@ -931,5 +951,5 @@
     "checked_at": "2026-12-01T13:01:04+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-02T05:00:59+00:00"
+  "nightly_updated_at": "2026-12-02T09:01:01+00:00"
 }
