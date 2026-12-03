@@ -937,11 +937,6 @@
       "id": "gCN7Eho3qc4",
       "title": "NBA's Nightly Recap | November 10, 2026",
       "published": "2026-11-11T09:01:54Z"
-    },
-    "2026-11-09": {
-      "id": "ETVUBCD7-Bk",
-      "title": "NBA's Nightly Recap | November 9, 2026",
-      "published": "2026-11-10T07:38:59Z"
     }
   },
   "nba_channel_cache": {
@@ -951,5 +946,5 @@
     "checked_at": "2026-12-02T14:01:06+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-02T09:01:01+00:00"
+  "nightly_updated_at": "2026-12-03T05:01:04+00:00"
 }
