@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-03T08:01:01+00:00",
+  "updated_at": "2026-12-04T05:01:08+00:00",
   "videos": [
+    {
+      "id": "io2vIEDdBWY",
+      "title": "Game Recap: Heat 125, Wizards 121 (Dec. 3)",
+      "published": "2026-12-04T04:23:21Z"
+    },
     {
       "id": "Lw5kYO1OhSM",
       "title": "Game Recap: Timberwolves 124, Clippers 122 (Dec. 2)",
@@ -831,16 +836,6 @@
       "id": "mDqyqMYsgpM",
       "title": "Game Recap: Suns 133, Clippers 110 (Nov. 10)",
       "published": "2026-11-11T06:07:57Z"
-    },
-    {
-      "id": "JPS3KAUdmqk",
-      "title": "Game Recap: Celtics 123, 76ers 101 (Nov. 10)",
-      "published": "2026-11-11T04:59:27Z"
-    },
-    {
-      "id": "B9kEEv3Xlis",
-      "title": "Game Recap: Knicks 117, Bucks 85 (Nov. 10)",
-      "published": "2026-11-11T04:41:48Z"
     }
   ],
   "channel_cache": {
@@ -952,11 +947,6 @@
       "id": "iQSno49cyIE",
       "title": "NBA's Nightly Recap | November 11, 2026",
       "published": "2026-11-12T07:29:21Z"
-    },
-    "2026-11-10": {
-      "id": "gCN7Eho3qc4",
-      "title": "NBA's Nightly Recap | November 10, 2026",
-      "published": "2026-11-11T09:01:54Z"
     }
   },
   "nba_channel_cache": {
@@ -966,5 +956,5 @@
     "checked_at": "2026-12-03T14:01:08+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-03T09:01:05+00:00"
+  "nightly_updated_at": "2026-12-04T05:01:08+00:00"
 }
