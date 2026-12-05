@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-05T04:00:59+00:00",
+  "updated_at": "2026-12-05T05:01:00+00:00",
   "videos": [
+    {
+      "id": "Gk83Vxm-sTM",
+      "title": "Game Recap: Hawks 107, 76ers 98 (Dec. 4)",
+      "published": "2026-12-05T04:51:54Z"
+    },
     {
       "id": "Wy5PL9nxDkU",
       "title": "Game Recap: Trail Blazers 118, Jazz 109  (Dec. 3)",
@@ -801,26 +806,6 @@
       "id": "AaCykWTI45s",
       "title": "Game Recap: Nets 145, Pelicans 111 (Nov. 11)",
       "published": "2026-11-12T05:10:10Z"
-    },
-    {
-      "id": "gd_UuGsV8aw",
-      "title": "Game Recap: Lakers 123, Bucks 112 (Nov. 11)",
-      "published": "2026-11-12T04:55:09Z"
-    },
-    {
-      "id": "rPEegcr3mX8",
-      "title": "Game Recap: Celtics 98, Raptors 93 (Nov. 11)",
-      "published": "2026-11-12T04:54:04Z"
-    },
-    {
-      "id": "HcPcC7UiOnk",
-      "title": "Game Recap: Cavaliers 115, Knicks 107 (Nov. 11)",
-      "published": "2026-11-12T04:44:04Z"
-    },
-    {
-      "id": "dSuJTVNHx6Q",
-      "title": "Game Recap: Spurs 124, Bulls 119 (Nov. 11)",
-      "published": "2026-11-12T04:24:17Z"
     }
   ],
   "channel_cache": {
@@ -932,11 +917,6 @@
       "id": "FWyvg-ZC1XU",
       "title": "NBA's Nightly Recap | November 12, 2026",
       "published": "2026-11-13T06:16:09Z"
-    },
-    "2026-11-11": {
-      "id": "iQSno49cyIE",
-      "title": "NBA's Nightly Recap | November 11, 2026",
-      "published": "2026-11-12T07:29:21Z"
     }
   },
   "nba_channel_cache": {
@@ -946,5 +926,5 @@
     "checked_at": "2026-12-04T14:41:31+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-04T07:14:15+00:00"
+  "nightly_updated_at": "2026-12-05T05:01:00+00:00"
 }
