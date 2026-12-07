@@ -1,7 +1,22 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-07T05:01:02+00:00",
+  "updated_at": "2026-12-07T07:01:03+00:00",
   "videos": [
+    {
+      "id": "vRant6lC1xM",
+      "title": "Game Recap: Nuggets 115, Kings 102 (Dec. 6)",
+      "published": "2026-12-07T06:00:32Z"
+    },
+    {
+      "id": "AOC3B9coqns",
+      "title": "Game Recap: Lakers 117, Thunder 113 (Dec. 6)",
+      "published": "2026-12-07T06:00:29Z"
+    },
+    {
+      "id": "25nPpRQcHDc",
+      "title": "Game Recap: Timberwolves 105, Clippers 104 (Dec. 6)",
+      "published": "2026-12-07T06:00:27Z"
+    },
     {
       "id": "PiGI_xWkvJM",
       "title": "Game Recap: Wizards 110, Knicks 105 (Dec. 6)",
@@ -766,26 +781,6 @@
       "id": "X0lLVB52yZY",
       "title": "Game Recap: Trail Blazers 120, Kings 107 (Nov. 13)",
       "published": "2026-11-14T08:40:36Z"
-    },
-    {
-      "id": "l2NbMW_iCR8",
-      "title": "Game Recap: Rockets 125, Jazz 118 (Nov. 13)",
-      "published": "2026-11-14T06:48:15Z"
-    },
-    {
-      "id": "iDbcbL2n7a4",
-      "title": "Game Recap: Grizzlies 142, Pelicans 111 (Nov. 13)",
-      "published": "2026-11-14T06:45:27Z"
-    },
-    {
-      "id": "n2jQkyeet9o",
-      "title": "Game Recap: Bulls 125, Hawks 117 (Nov. 13)",
-      "published": "2026-11-14T06:43:42Z"
-    },
-    {
-      "id": "dTiUDxgTuvg",
-      "title": "Game Recap: Heat 133, Cavaliers 121 (Nov. 13)",
-      "published": "2026-11-14T06:24:47Z"
     }
   ],
   "channel_cache": {
@@ -793,6 +788,11 @@
     "checked_at": "2026-12-06T18:00:58+00:00"
   },
   "nightly_recaps": {
+    "2026-12-06": {
+      "id": "8kXesrclIKA",
+      "title": "NBA's Nightly Recap | December 6, 2026",
+      "published": "2026-12-07T06:21:53Z"
+    },
     "2026-12-05": {
       "id": "2Zv2HvJZmVk",
       "title": "NBA's Nightly Recap | December 5, 2026",
@@ -906,5 +906,5 @@
     "checked_at": "2026-12-06T15:01:08+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-07T05:01:02+00:00"
+  "nightly_updated_at": "2026-12-07T07:01:03+00:00"
 }
