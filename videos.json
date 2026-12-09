@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-09T07:01:03+00:00",
+  "updated_at": "2026-12-09T08:01:01+00:00",
   "videos": [
+    {
+      "id": "PVMAE5az-RY",
+      "title": "Game Recap: Spurs 109, Grizzlies 91 (Dec. 8)",
+      "published": "2026-12-09T07:57:02Z"
+    },
     {
       "id": "8ChkE4OIJhk",
       "title": "Game Recap: Celtics 111, Hawks 97 (Dec. 8)",
@@ -731,7 +736,7 @@
     "2026-12-08": {
       "id": "y1bfNXFB3EY",
       "title": "NBA's Nightly Recap | December 8, 2026",
-      "published": "2026-12-09T06:57:53Z"
+      "published": "2026-12-09T07:02:34Z"
     },
     "2026-12-07": {
       "id": "NOLc_kjtspY",
@@ -846,5 +851,5 @@
     "checked_at": "2026-12-08T16:01:06+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-09T07:01:03+00:00"
+  "nightly_updated_at": "2026-12-09T08:01:01+00:00"
 }
