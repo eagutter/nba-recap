@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-09T06:01:01+00:00",
+  "updated_at": "2026-12-09T07:01:03+00:00",
   "videos": [
     {
       "id": "8ChkE4OIJhk",
@@ -721,11 +721,6 @@
       "id": "L18ajTZX-uc",
       "title": "Game Recap: Grizzlies 136, Wizards 120 (Nov. 16)",
       "published": "2026-11-17T03:36:24Z"
-    },
-    {
-      "id": "cQcezTUQ6pI",
-      "title": "Game Recap: Thunder, Kings (Nov. 15)",
-      "published": "2026-11-16T06:08:24Z"
     }
   ],
   "channel_cache": {
@@ -733,6 +728,11 @@
     "checked_at": "2026-12-08T18:01:05+00:00"
   },
   "nightly_recaps": {
+    "2026-12-08": {
+      "id": "y1bfNXFB3EY",
+      "title": "NBA's Nightly Recap | December 8, 2026",
+      "published": "2026-12-09T06:57:53Z"
+    },
     "2026-12-07": {
       "id": "NOLc_kjtspY",
       "title": "NBA's Nightly Recap | December 7, 2026",
@@ -846,5 +846,5 @@
     "checked_at": "2026-12-08T16:01:06+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-09T05:01:02+00:00"
+  "nightly_updated_at": "2026-12-09T07:01:03+00:00"
 }
