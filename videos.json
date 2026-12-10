@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-10T04:01:01+00:00",
+  "updated_at": "2026-12-10T05:01:03+00:00",
   "videos": [
     {
       "id": "PVMAE5az-RY",
@@ -711,11 +711,6 @@
       "id": "2uhk1cNScJ8",
       "title": "Game Recap: Heat 128, Rockets 1110 (Nov. 16)",
       "published": "2026-11-17T06:42:30Z"
-    },
-    {
-      "id": "sRUpDt19nfk",
-      "title": "Game Recap: Cavaliers 126, Bulls 115 (Nov. 16)",
-      "published": "2026-11-17T04:48:28Z"
     }
   ],
   "channel_cache": {
@@ -827,11 +822,6 @@
       "id": "UlFNmd1e_Q4",
       "title": "NBA's Nightly Recap | November 17, 2026",
       "published": "2026-11-18T08:20:52Z"
-    },
-    "2026-11-16": {
-      "id": "Iuykco0mBYQ",
-      "title": "NBA's Nightly Recap | November 16, 2026",
-      "published": "2026-11-17T06:54:14Z"
     }
   },
   "nba_channel_cache": {
@@ -841,5 +831,5 @@
     "checked_at": "2026-12-09T16:26:08+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-09T08:01:01+00:00"
+  "nightly_updated_at": "2026-12-10T05:01:03+00:00"
 }
