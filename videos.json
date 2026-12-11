@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-11T08:01:03+00:00",
+  "updated_at": "2026-12-11T09:01:06+00:00",
   "videos": [
     {
       "id": "wefkooqsAqA",
@@ -726,16 +726,6 @@
       "id": "YaiYFNwTdAk",
       "title": "Game Recap: Rockets 119, Pacers 104 (Nov. 18)",
       "published": "2026-11-19T03:30:12Z"
-    },
-    {
-      "id": "d3pGYvHvZVU",
-      "title": "Game Recap: Lakers 118, Hornets 114 (Nov. 17)",
-      "published": "2026-11-18T08:20:15Z"
-    },
-    {
-      "id": "x85QXnZzrlE",
-      "title": "Game Recap: Jazz 132, Clippers 107 (Nov. 17)",
-      "published": "2026-11-18T08:02:33Z"
     }
   ],
   "channel_cache": {
@@ -743,6 +733,11 @@
     "checked_at": "2026-12-10T19:01:08+00:00"
   },
   "nightly_recaps": {
+    "2026-12-10": {
+      "id": "5es_dTGTP7Q",
+      "title": "NBA's Nightly Recap | December 10, 2026",
+      "published": "2026-12-11T08:42:05Z"
+    },
     "2026-12-08": {
       "id": "y1bfNXFB3EY",
       "title": "NBA's Nightly Recap | December 8, 2026",
@@ -851,5 +846,5 @@
     "checked_at": "2026-12-10T17:01:10+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-11T05:01:06+00:00"
+  "nightly_updated_at": "2026-12-11T09:01:06+00:00"
 }
