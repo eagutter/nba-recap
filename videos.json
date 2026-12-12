@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-12T04:01:04+00:00",
+  "updated_at": "2026-12-12T05:01:05+00:00",
   "videos": [
     {
       "id": "wefkooqsAqA",
@@ -686,31 +686,6 @@
       "id": "iCaB-jm_CqM",
       "title": "Game Recap: Suns 128, Kings 107 (Nov. 18)",
       "published": "2026-11-19T07:25:38Z"
-    },
-    {
-      "id": "eUfFkN2zDtg",
-      "title": "Game Recap: Mavericks 116, Warriors 94 (Nov. 18)",
-      "published": "2026-11-19T04:40:00Z"
-    },
-    {
-      "id": "9uMHdJtKUlY",
-      "title": "Game Recap: Hawks 117, Thunder 112 (Nov. 18)",
-      "published": "2026-11-19T04:26:17Z"
-    },
-    {
-      "id": "Z690MhYc-Zs",
-      "title": "Game Recap: Heat 137, Bucks 130 (Nov. 18)",
-      "published": "2026-11-19T04:24:55Z"
-    },
-    {
-      "id": "RIU4Z2srpm4",
-      "title": "Game Recap: Wizards 103, Raptors 99 (Nov. 18)",
-      "published": "2026-11-19T04:23:43Z"
-    },
-    {
-      "id": "VfLIDHJkyg0",
-      "title": "Game Recap: Grizzlies 124, Cavaliers 121 (Nov. 18)",
-      "published": "2026-11-19T04:11:59Z"
     }
   ],
   "channel_cache": {
@@ -817,11 +792,6 @@
       "id": "-UedEoekVC8",
       "title": "NBA's Nightly Recap | November 19, 2026",
       "published": "2026-11-20T08:05:01Z"
-    },
-    "2026-11-18": {
-      "id": "-BaefWqnu98",
-      "title": "NBA's Nightly Recap | November 18, 2026",
-      "published": "2026-11-19T07:00:03Z"
     }
   },
   "nba_channel_cache": {
@@ -831,5 +801,5 @@
     "checked_at": "2026-12-11T18:01:00+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-11T09:01:06+00:00"
+  "nightly_updated_at": "2026-12-12T05:01:05+00:00"
 }
