@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-12T05:01:05+00:00",
+  "updated_at": "2026-12-12T06:01:03+00:00",
   "videos": [
+    {
+      "id": "X1-2jVgBhMg",
+      "title": "Game Recap: Celtics 94, Spurs 84 (Dec. 11)",
+      "published": "2026-12-12T05:44:18Z"
+    },
     {
       "id": "wefkooqsAqA",
       "title": "Game Recap: Thunder 123, Suns 104 (Dec. 10)",
@@ -693,6 +698,11 @@
     "checked_at": "2026-12-11T20:01:10+00:00"
   },
   "nightly_recaps": {
+    "2026-12-11": {
+      "id": "OeoQIJn6bl8",
+      "title": "NBA's Nightly Recap | December 11, 2026",
+      "published": "2026-12-12T05:56:33Z"
+    },
     "2026-12-10": {
       "id": "5es_dTGTP7Q",
       "title": "NBA's Nightly Recap | December 10, 2026",
@@ -801,5 +811,5 @@
     "checked_at": "2026-12-11T18:01:00+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-12T05:01:05+00:00"
+  "nightly_updated_at": "2026-12-12T06:01:03+00:00"
 }
