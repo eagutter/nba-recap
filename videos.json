@@ -1,7 +1,17 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-13T02:01:04+00:00",
+  "updated_at": "2026-12-13T05:01:02+00:00",
   "videos": [
+    {
+      "id": "dmKy92kHEqg",
+      "title": "Game Recap: Magic 118, 76ers 100 (Dec. 12)",
+      "published": "2026-12-13T04:52:50Z"
+    },
+    {
+      "id": "4-BcpFOggEI",
+      "title": "Game Recap: Hornets 96, Wizards 90 (Dec. 12)",
+      "published": "2026-12-13T04:01:56Z"
+    },
     {
       "id": "_UUQXoMThMw",
       "title": "Game Recap: Grizzlies 136, Bucks 103 (Dec. 12)",
@@ -671,11 +681,6 @@
       "id": "SM8uhF8jqAM",
       "title": "Game Recap: Grizzlies 126, Warriors 98 (Nov. 19)",
       "published": "2026-11-20T05:16:16Z"
-    },
-    {
-      "id": "TYS_1aZAlno",
-      "title": "Game Recap: Knicks 102, Timberwolves 99 (Nov. 19)",
-      "published": "2026-11-20T05:00:25Z"
     }
   ],
   "channel_cache": {
@@ -782,11 +787,6 @@
       "id": "Al-EioHioAw",
       "title": "NBA's Nightly Recap | November 20, 2026",
       "published": "2026-11-21T09:07:17Z"
-    },
-    "2026-11-19": {
-      "id": "-UedEoekVC8",
-      "title": "NBA's Nightly Recap | November 19, 2026",
-      "published": "2026-11-20T08:05:01Z"
     }
   },
   "nba_channel_cache": {
@@ -796,5 +796,5 @@
     "checked_at": "2026-12-12T18:01:02+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-12T07:01:01+00:00"
+  "nightly_updated_at": "2026-12-13T05:01:02+00:00"
 }
