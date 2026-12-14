@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-14T06:01:04+00:00",
+  "updated_at": "2026-12-14T07:01:12+00:00",
   "videos": [
     {
       "id": "ZIWh4XaPiso",
@@ -686,11 +686,6 @@
       "id": "DRNUELrjKms",
       "title": "Game Recap: Suns 111, Jazz 101 (Nov. 20)",
       "published": "2026-11-21T07:43:07Z"
-    },
-    {
-      "id": "GPpke-b73FU",
-      "title": "Game Recap: Raptors 105, Pistons 102 (Nov. 20)",
-      "published": "2026-11-21T06:09:22Z"
     }
   ],
   "channel_cache": {
@@ -698,6 +693,11 @@
     "checked_at": "2026-12-13T22:01:03+00:00"
   },
   "nightly_recaps": {
+    "2026-12-13": {
+      "id": "QfL6yMXJtfg",
+      "title": "NBA's Nightly Recap | December 13, 2026",
+      "published": "2026-12-14T06:09:02Z"
+    },
     "2026-12-12": {
       "id": "bs-jrOS0wls",
       "title": "NBA's Nightly Recap | December 12, 2026",
@@ -806,5 +806,5 @@
     "checked_at": "2026-12-13T18:01:02+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-14T05:01:03+00:00"
+  "nightly_updated_at": "2026-12-14T07:01:12+00:00"
 }
