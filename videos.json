@@ -1,7 +1,17 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-15T04:01:10+00:00",
+  "updated_at": "2026-12-15T05:01:11+00:00",
   "videos": [
+    {
+      "id": "Islth5kJhww",
+      "title": "Game Recap: Mavericks 119, Bucks 104 (Dec. 14)",
+      "published": "2026-12-15T04:51:56Z"
+    },
+    {
+      "id": "tkxMPZ_yYAk",
+      "title": "Game Recap: Nets 108, Pistons 106 (Dec. 14)",
+      "published": "2026-12-15T04:15:40Z"
+    },
     {
       "id": "Mg8wDJqgWbY",
       "title": "Game Recap: Celtics 134, Wizards 103 (Dec. 14)",
@@ -787,11 +797,6 @@
       "id": "vm3YVrO_ug4",
       "title": "NBA's Nightly Recap | November 22, 2026",
       "published": "2026-11-23T05:37:42Z"
-    },
-    "2026-11-21": {
-      "id": "QIZUemPDDmU",
-      "title": "NBA's Nightly Recap | November 21, 2026",
-      "published": "2026-11-22T07:23:42Z"
     }
   },
   "nba_channel_cache": {
@@ -801,5 +806,5 @@
     "checked_at": "2026-12-14T18:01:03+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-14T07:01:12+00:00"
+  "nightly_updated_at": "2026-12-15T05:01:11+00:00"
 }
