@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-16T03:01:05+00:00",
+  "updated_at": "2026-12-16T05:01:16+00:00",
   "videos": [
     {
       "id": "HUvAsoxFxr0",
@@ -671,21 +671,6 @@
       "id": "RYcKHQbXI1Y",
       "title": "Game Recap: Knicks 113, Pacers 106 (Nov. 22)",
       "published": "2026-11-23T05:18:48Z"
-    },
-    {
-      "id": "RzcdJSKO1c0",
-      "title": "Game Recap: Mavericks 116, Jazz 114 (Nov. 22)",
-      "published": "2026-11-23T04:17:38Z"
-    },
-    {
-      "id": "0mGpr7Sd7fo",
-      "title": "Game Recap: Nuggets 151, Bulls 145 (Nov. 22)",
-      "published": "2026-11-23T04:11:00Z"
-    },
-    {
-      "id": "O2idaY8IQLY",
-      "title": "Game Recap: Wizards 116, Magic 96 (Nov. 22)",
-      "published": "2026-11-23T04:02:18Z"
     }
   ],
   "channel_cache": {
@@ -792,11 +777,6 @@
       "id": "WVxW1iScWKg",
       "title": "NBA's Nightly Recap | November 23, 2026",
       "published": "2026-11-24T07:05:21Z"
-    },
-    "2026-11-22": {
-      "id": "vm3YVrO_ug4",
-      "title": "NBA's Nightly Recap | November 22, 2026",
-      "published": "2026-11-23T05:37:42Z"
     }
   },
   "nba_channel_cache": {
@@ -806,5 +786,5 @@
     "checked_at": "2026-12-15T18:01:08+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-15T07:01:08+00:00"
+  "nightly_updated_at": "2026-12-16T05:01:16+00:00"
 }
