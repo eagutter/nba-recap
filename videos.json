@@ -1,7 +1,22 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-17T04:01:09+00:00",
+  "updated_at": "2026-12-17T05:01:27+00:00",
   "videos": [
+    {
+      "id": "ff1GkTGH_mA",
+      "title": "Game Recap: Pacers 129, Warriors 106 (Dec. 16)",
+      "published": "2026-12-17T04:57:43Z"
+    },
+    {
+      "id": "Oa340kEg8MM",
+      "title": "Game Recap: Suns 120, Pistons 108 (Dec. 16)",
+      "published": "2026-12-17T04:35:56Z"
+    },
+    {
+      "id": "pYM_xRed_xk",
+      "title": "Game Recap: Celtics 119, Wizards 114 (Dec. 16)",
+      "published": "2026-12-17T04:30:58Z"
+    },
     {
       "id": "AWixN3T5_U4",
       "title": "Game Recap: Hornets 109, Clippers 86 (Dec. 16)",
@@ -646,36 +661,6 @@
       "id": "-KyrLfcA1Cg",
       "title": "Game Recap: Rockets 116, Clippers 104 (Nov. 23)",
       "published": "2026-11-24T05:20:12Z"
-    },
-    {
-      "id": "D8KIKt9i4e4",
-      "title": "Game Recap: Bulls 122, Cavaliers 108 (Nov. 23)",
-      "published": "2026-11-24T04:34:19Z"
-    },
-    {
-      "id": "MS6gTOpFGgo",
-      "title": "Game Recap: Pacers 125, Thunder 120 (Nov. 23)",
-      "published": "2026-11-24T04:33:57Z"
-    },
-    {
-      "id": "URVh9fE4tZ0",
-      "title": "Game Recap: Timberwolves 142, Nets 116 (Nov. 23)",
-      "published": "2026-11-24T04:33:37Z"
-    },
-    {
-      "id": "dHhSjR_3JCo",
-      "title": "Game Recap: Bucks 116, Raptors 111 (Nov. 23)",
-      "published": "2026-11-24T04:33:23Z"
-    },
-    {
-      "id": "9BnJcJ_VQTk",
-      "title": "Game Recap: Grizzlies 117, Hornets 111 (Nov. 23)",
-      "published": "2026-11-24T04:33:09Z"
-    },
-    {
-      "id": "xTWgc-oKgZ0",
-      "title": "Game Recap: Trail Blazers 128, 76ers 111 (Nov. 23)",
-      "published": "2026-11-24T04:32:55Z"
     }
   ],
   "channel_cache": {
@@ -782,11 +767,6 @@
       "id": "fSyi8WmaoY0",
       "title": "NBA's Nightly Recap | November 24, 2026",
       "published": "2026-11-25T07:09:24Z"
-    },
-    "2026-11-23": {
-      "id": "WVxW1iScWKg",
-      "title": "NBA's Nightly Recap | November 23, 2026",
-      "published": "2026-11-24T07:05:21Z"
     }
   },
   "nba_channel_cache": {
@@ -796,5 +776,5 @@
     "checked_at": "2026-12-16T18:01:12+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-16T10:01:06+00:00"
+  "nightly_updated_at": "2026-12-17T05:01:27+00:00"
 }
