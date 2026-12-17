@@ -1,7 +1,22 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-17T05:01:27+00:00",
+  "updated_at": "2026-12-17T06:01:17+00:00",
   "videos": [
+    {
+      "id": "4rnndQ4Jc4U",
+      "title": "Game Recap: Cavaliers 130, Magic 112 (Dec. 16)",
+      "published": "2026-12-17T05:58:08Z"
+    },
+    {
+      "id": "muARWXakSmM",
+      "title": "Game Recap: Spurs 106, Raptors 93 (Dec. 16)",
+      "published": "2026-12-17T05:03:25Z"
+    },
+    {
+      "id": "aO8zwAjasJ4",
+      "title": "Game Recap: Mavericks 124, Nets 118 (Dec. 16)",
+      "published": "2026-12-17T05:01:10Z"
+    },
     {
       "id": "ff1GkTGH_mA",
       "title": "Game Recap: Pacers 129, Warriors 106 (Dec. 16)",
@@ -651,16 +666,6 @@
       "id": "TLXBprAwLTo",
       "title": "Game Recap: Lakers 109, Jazz 94 (Nov. 23)",
       "published": "2026-11-24T06:36:02Z"
-    },
-    {
-      "id": "arvwjLRUcac",
-      "title": "Game Recap: Suns 123, Pelicans 119 (Nov. 23)",
-      "published": "2026-11-24T05:20:35Z"
-    },
-    {
-      "id": "-KyrLfcA1Cg",
-      "title": "Game Recap: Rockets 116, Clippers 104 (Nov. 23)",
-      "published": "2026-11-24T05:20:12Z"
     }
   ],
   "channel_cache": {
