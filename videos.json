@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-17T09:01:08+00:00",
+  "updated_at": "2026-12-18T04:01:11+00:00",
   "videos": [
+    {
+      "id": "GRjO79OkRvE",
+      "title": "Game Recap: 76ers 111, Mavericks 108 (Dec.17)",
+      "published": "2026-12-18T03:51:08Z"
+    },
     {
       "id": "621YpuFD6TU",
       "title": "Game Recap: Lakers 121, Timberwolves 118 (Dec. 16)",
@@ -681,11 +686,6 @@
       "id": "CbkDeTVee2c",
       "title": "Game Recap: Celtics 131, Wizards 116 (Nov. 24)",
       "published": "2026-11-25T04:51:09Z"
-    },
-    {
-      "id": "-7f2wvZA8s4",
-      "title": "Game Recap: Pistons 104, Magic 86 (Nov. 24)",
-      "published": "2026-11-25T03:34:56Z"
     }
   ],
   "channel_cache": {
