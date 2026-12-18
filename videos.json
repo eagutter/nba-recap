@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-18T04:01:11+00:00",
+  "updated_at": "2026-12-18T05:01:27+00:00",
   "videos": [
+    {
+      "id": "cgByZwGbdzc",
+      "title": "Game Recap: Trail Blazers 108, Pacers 100 (Dec.17)",
+      "published": "2026-12-18T04:27:42Z"
+    },
     {
       "id": "GRjO79OkRvE",
       "title": "Game Recap: 76ers 111, Mavericks 108 (Dec.17)",
@@ -681,11 +686,6 @@
       "id": "XN-D_Z4FvJc",
       "title": "Game Recap: Mavericks 120, Nuggets 101 (Nov. 24)",
       "published": "2026-11-25T08:00:37Z"
-    },
-    {
-      "id": "CbkDeTVee2c",
-      "title": "Game Recap: Celtics 131, Wizards 116 (Nov. 24)",
-      "published": "2026-11-25T04:51:09Z"
     }
   ],
   "channel_cache": {
@@ -792,11 +792,6 @@
       "id": "SEhz3l_hehc",
       "title": "NBA's Nightly Recap | November 25, 2026",
       "published": "2026-11-26T07:36:31Z"
-    },
-    "2026-11-24": {
-      "id": "fSyi8WmaoY0",
-      "title": "NBA's Nightly Recap | November 24, 2026",
-      "published": "2026-11-25T07:09:24Z"
     }
   },
   "nba_channel_cache": {
@@ -806,5 +801,5 @@
     "checked_at": "2026-12-17T19:01:14+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-17T07:01:15+00:00"
+  "nightly_updated_at": "2026-12-18T05:01:27+00:00"
 }
