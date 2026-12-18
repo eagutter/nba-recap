@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-18T05:01:27+00:00",
+  "updated_at": "2026-12-18T08:01:11+00:00",
   "videos": [
     {
       "id": "cgByZwGbdzc",
@@ -681,11 +681,6 @@
       "id": "gF7B92Gyj6Y",
       "title": "Game Recap: 76ers 111, Heat 104 (Nov. 25)",
       "published": "2026-11-26T02:27:52Z"
-    },
-    {
-      "id": "XN-D_Z4FvJc",
-      "title": "Game Recap: Mavericks 120, Nuggets 101 (Nov. 24)",
-      "published": "2026-11-25T08:00:37Z"
     }
   ],
   "channel_cache": {
@@ -693,6 +688,11 @@
     "checked_at": "2026-12-17T23:01:14+00:00"
   },
   "nightly_recaps": {
+    "2026-12-17": {
+      "id": "20E9hAYuiAs",
+      "title": "NBA's Nightly Recap | December 17, 2026",
+      "published": "2026-12-18T07:06:38Z"
+    },
     "2026-12-16": {
       "id": "QQvwENuZU0E",
       "title": "NBA's Nightly Recap | December 16, 2026",
@@ -801,5 +801,5 @@
     "checked_at": "2026-12-17T19:01:14+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-18T05:01:27+00:00"
+  "nightly_updated_at": "2026-12-18T08:01:11+00:00"
 }
