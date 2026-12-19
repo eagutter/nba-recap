@@ -1,7 +1,57 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-19T04:01:08+00:00",
+  "updated_at": "2026-12-19T05:01:07+00:00",
   "videos": [
+    {
+      "id": "O72gBCjTABI",
+      "title": "Game Recap: Rockets 131, Grizzlies 104 (Dec. 18)",
+      "published": "2026-12-19T04:56:04Z"
+    },
+    {
+      "id": "jozBirpDfrs",
+      "title": "Game Recap: Kings 123, Pelicans 112 (Dec. 18)",
+      "published": "2026-12-19T04:49:04Z"
+    },
+    {
+      "id": "n55VbQDBUsE",
+      "title": "Game Recap: Bulls 111, Spurs 107 (Dec. 18)",
+      "published": "2026-12-19T04:43:36Z"
+    },
+    {
+      "id": "406udU6b6w8",
+      "title": "Game Recap: Heat 117, Clippers 106 (Dec. 18)",
+      "published": "2026-12-19T04:39:21Z"
+    },
+    {
+      "id": "WFtHHl36qGA",
+      "title": "Game Recap: Lakers 131, Timberwolves 116 (Dec. 18)",
+      "published": "2026-12-19T04:33:11Z"
+    },
+    {
+      "id": "Y5it31P6neI",
+      "title": "Game Recap: Suns 119, Bucks 113 (Dec. 18)",
+      "published": "2026-12-19T04:28:03Z"
+    },
+    {
+      "id": "nT7T2N19qqo",
+      "title": "Game Recap: Magic 101, Nets 97 (Dec. 18)",
+      "published": "2026-12-19T04:19:44Z"
+    },
+    {
+      "id": "6ZEsagkGIQg",
+      "title": "Game Recap: Celtics 144, Jazz 129",
+      "published": "2026-12-19T04:14:03Z"
+    },
+    {
+      "id": "__yZ59duS70",
+      "title": "Game Recap: Pistons 118, Cavaliers 109 (Dec. 18)",
+      "published": "2026-12-19T04:06:09Z"
+    },
+    {
+      "id": "pcv_yS35vVE",
+      "title": "Game Recap: Wizards 108, Knicks 105 (Dec. 18)",
+      "published": "2026-12-19T04:01:22Z"
+    },
     {
       "id": "30NWniZsQEw",
       "title": "Game Recap: Raptors 115, Warriors 112 (Dec. 18)",
@@ -666,26 +716,6 @@
       "id": "bUNZVlXcO28",
       "title": "Game Recap: Nets 104, Bucks 97 (Nov. 25)",
       "published": "2026-11-26T05:01:13Z"
-    },
-    {
-      "id": "WdF2VIO5OB0",
-      "title": "Game Recap: Bulls 107, Hornets 105 (Nov. 25)",
-      "published": "2026-11-26T04:36:21Z"
-    },
-    {
-      "id": "qRyHhwddFg4",
-      "title": "Game Recap: Grizzlies 115, Clippers 97 (Nov. 25)",
-      "published": "2026-11-26T04:13:06Z"
-    },
-    {
-      "id": "p89zW9H3K1E",
-      "title": "Game Recap: Timberwolves 113, Thunder 106 (Nov. 25)",
-      "published": "2026-11-26T04:08:28Z"
-    },
-    {
-      "id": "ztOdt6cXrJk",
-      "title": "Game Recap: Knicks 121, Cavaliers 102 (Nov. 25)",
-      "published": "2026-11-26T04:02:42Z"
     }
   ],
   "channel_cache": {
@@ -792,11 +822,6 @@
       "id": "WR7bu4PP1hs",
       "title": "NBA's Nightly Recap | November 27, 2026",
       "published": "2026-11-28T06:58:12Z"
-    },
-    "2026-11-25": {
-      "id": "SEhz3l_hehc",
-      "title": "NBA's Nightly Recap | November 25, 2026",
-      "published": "2026-11-26T07:36:31Z"
     }
   },
   "nba_channel_cache": {
@@ -806,5 +831,5 @@
     "checked_at": "2026-12-18T20:01:25+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-18T08:01:11+00:00"
+  "nightly_updated_at": "2026-12-19T05:01:07+00:00"
 }
