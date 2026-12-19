@@ -713,6 +713,11 @@
     "checked_at": "2026-12-18T23:01:19+00:00"
   },
   "nightly_recaps": {
+    "2026-12-18": {
+      "id": "28lMiMcuZ1E",
+      "title": "NBA's Nightly Recap | December 18, 2026",
+      "published": "2026-12-19T07:13:55Z"
+    },
     "2026-12-17": {
       "id": "20E9hAYuiAs",
       "title": "NBA's Nightly Recap | December 17, 2026",
@@ -821,5 +826,5 @@
     "checked_at": "2026-12-18T20:01:25+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-19T05:01:07+00:00"
+  "nightly_updated_at": "2026-12-19T07:47:36+00:00"
 }
