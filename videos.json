@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-20T05:01:06+00:00",
+  "updated_at": "2026-12-20T06:01:10+00:00",
   "videos": [
+    {
+      "id": "xbyBquocTfc",
+      "title": "Game Recap: Mavericks 128, Bulls 107 (Dec. 19)",
+      "published": "2026-12-20T06:00:00Z"
+    },
     {
       "id": "PBKPXv5nYOc",
       "title": "Game Recap: Hawks 99, Magic 91 (Dec. 19)",
