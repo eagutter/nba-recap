@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-21T06:01:08+00:00",
+  "updated_at": "2026-12-21T08:01:07+00:00",
   "videos": [
+    {
+      "id": "Rv5eJedgP2k",
+      "title": "Game Recap: Pacers 132, Clippers 124",
+      "published": "2026-12-21T07:20:48Z"
+    },
     {
       "id": "nhw1JuBJSBA",
       "title": "Game Recap: Heat 119, Kings 107",
@@ -706,36 +711,6 @@
       "id": "3ZmE-Y-u5Yo",
       "title": "Game Recap: Magic 116, Wizards 91 (Nov. 28)",
       "published": "2026-11-29T02:38:24Z"
-    },
-    {
-      "id": "ddzK7_HAN8A",
-      "title": "Game Recap: Trail Blazers 116, Warriors 94 (Nov. 27)",
-      "published": "2026-11-28T07:26:31Z"
-    },
-    {
-      "id": "iSls8CVp3Zo",
-      "title": "Game Recap: Pelicans 105, Clippers 104 (Nov. 27)",
-      "published": "2026-11-28T07:25:42Z"
-    },
-    {
-      "id": "HptwbkdjGeE",
-      "title": "Game Recap: Nuggets 120, Jazz 107 (Nov. 27)",
-      "published": "2026-11-28T07:25:00Z"
-    },
-    {
-      "id": "V5k9eDdqjLg",
-      "title": "Game Recap: Spurs 99, Lakers 96 (Nov. 27)",
-      "published": "2026-11-28T07:23:51Z"
-    },
-    {
-      "id": "9JSwEsqtshQ",
-      "title": "Game Recap: Mavericks 113, Suns 109 (Nov. 27)",
-      "published": "2026-11-28T07:22:58Z"
-    },
-    {
-      "id": "4rwEA-Wks7g",
-      "title": "Game Recap: Grizzlies 114, Timberwolves 109 (Nov. 27)",
-      "published": "2026-11-28T07:22:11Z"
     }
   ],
   "channel_cache": {
@@ -743,6 +718,11 @@
     "checked_at": "2026-12-21T00:01:16+00:00"
   },
   "nightly_recaps": {
+    "2026-12-20": {
+      "id": "7VeIUJII5ys",
+      "title": "NBA's Nightly Recap | December 20, 2026",
+      "published": "2026-12-21T07:26:27Z"
+    },
     "2026-12-19": {
       "id": "Ro1PQNrx_AY",
       "title": "NBA's Nightly Recap | December 19, 2026",
@@ -856,5 +836,5 @@
     "checked_at": "2026-12-20T21:01:26+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-21T05:01:28+00:00"
+  "nightly_updated_at": "2026-12-21T08:01:07+00:00"
 }
