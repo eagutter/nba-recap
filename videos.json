@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-20T06:10:49+00:00",
+  "updated_at": "2026-12-21T00:01:16+00:00",
   "videos": [
+    {
+      "id": "HVsrgp6mKDE",
+      "title": "Game Recap: Nets 105, Wizards 102",
+      "published": "2026-12-20T23:51:57Z"
+    },
     {
       "id": "poQ0McNlFHI",
       "title": "Game Recap: Lakers 114, Nuggets 106 (Dec. 19)",
@@ -720,7 +725,7 @@
   ],
   "channel_cache": {
     "uploads_playlist_id": "UULd4dSmXdrJykO_hgOzbfPw",
-    "checked_at": "2026-12-20T00:01:10+00:00"
+    "checked_at": "2026-12-21T00:01:16+00:00"
   },
   "nightly_recaps": {
     "2026-12-19": {
