@@ -1,7 +1,27 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-21T01:01:14+00:00",
+  "updated_at": "2026-12-21T05:01:28+00:00",
   "videos": [
+    {
+      "id": "JVm7hTa1eZk",
+      "title": "Game Recap: Warriors 116, Bucks 101",
+      "published": "2026-12-21T05:00:30Z"
+    },
+    {
+      "id": "ukirsqzTqYU",
+      "title": "Game Recap: Celtics 118, Pistons 115",
+      "published": "2026-12-21T04:58:16Z"
+    },
+    {
+      "id": "CRma2bUKP1g",
+      "title": "Game Recap: Thunder 120, Hawks 110",
+      "published": "2026-12-21T04:56:29Z"
+    },
+    {
+      "id": "7Tcri75K9WY",
+      "title": "Game Recap: Cavaliers 119, Jazz 115",
+      "published": "2026-12-21T04:56:25Z"
+    },
     {
       "id": "flvoh1WONUw",
       "title": "Game Recap: Suns 105, Grizzlies 96",
@@ -711,26 +731,6 @@
       "id": "RESylAYKKpI",
       "title": "Game Recap: Hawks 87, Celtics 86 (Nov. 27)",
       "published": "2026-11-28T05:38:35Z"
-    },
-    {
-      "id": "UW0_AVyhlMc",
-      "title": "Game Recap: Raptors 124, Nets 100 (Nov. 27)",
-      "published": "2026-11-28T04:41:15Z"
-    },
-    {
-      "id": "1kmNirP8Kuc",
-      "title": "Game Recap: 76ers 111, Pacers 87 (Nov. 27)",
-      "published": "2026-11-28T04:39:00Z"
-    },
-    {
-      "id": "JT7CkuULyQw",
-      "title": "Game Recap: Pistons 113, Bucks 98 (Nov. 27)",
-      "published": "2026-11-28T04:38:17Z"
-    },
-    {
-      "id": "yWpfWrf6dV0",
-      "title": "Game Recap: Heat 108, Knicks 105 (Nov. 27)",
-      "published": "2026-11-28T04:37:26Z"
     }
   ],
   "channel_cache": {
@@ -842,11 +842,6 @@
       "id": "Lmj7rL7-Xzk",
       "title": "NBA's Nightly Recap | November 28, 2026",
       "published": "2026-11-29T06:40:11Z"
-    },
-    "2026-11-27": {
-      "id": "WR7bu4PP1hs",
-      "title": "NBA's Nightly Recap | November 27, 2026",
-      "published": "2026-11-28T06:58:12Z"
     }
   },
   "nba_channel_cache": {
@@ -856,5 +851,5 @@
     "checked_at": "2026-12-20T21:01:26+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-20T07:01:08+00:00"
+  "nightly_updated_at": "2026-12-21T05:01:28+00:00"
 }
