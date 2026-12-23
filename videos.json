@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-23T07:01:14+00:00",
+  "updated_at": "2026-12-23T08:01:12+00:00",
   "videos": [
+    {
+      "id": "zIWV0DCxEJA",
+      "title": "Game Recap: Mavericks 128, Warriors 118 (Dec. 22)",
+      "published": "2026-12-23T07:26:30Z"
+    },
     {
       "id": "v8X02Z3MQmo",
       "title": "Game Recap: Pistons 127, Thunder 117 (Dec. 22)",
@@ -698,6 +703,11 @@
     "checked_at": "2026-12-23T01:01:13+00:00"
   },
   "nightly_recaps": {
+    "2026-12-22": {
+      "id": "sg4bd04NB1I",
+      "title": "NBA's Nightly Recap | December 22, 2026",
+      "published": "2026-12-23T07:57:59Z"
+    },
     "2026-12-21": {
       "id": "YMrMu5NPk0c",
       "title": "NBA's Nightly Recap | December 21, 2026",
@@ -811,5 +821,5 @@
     "checked_at": "2026-12-22T22:01:10+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-23T05:01:30+00:00"
+  "nightly_updated_at": "2026-12-23T08:01:12+00:00"
 }
