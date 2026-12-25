@@ -842,11 +842,6 @@
       "id": "b2yjTfGD2Mo",
       "title": "NBA's Nightly Recap | December 2, 2026",
       "published": "2026-12-03T09:00:24Z"
-    },
-    "2026-12-01": {
-      "id": "uGQFpwMRjG0",
-      "title": "NBA's Nightly Recap | December 1, 2026",
-      "published": "2026-12-02T08:24:53Z"
     }
   },
   "nba_channel_cache": {
@@ -856,5 +851,5 @@
     "checked_at": "2026-12-24T23:01:23+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-24T10:01:12+00:00"
+  "nightly_updated_at": "2026-12-25T05:01:17+00:00"
 }
