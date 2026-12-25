@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-24T09:01:12+00:00",
+  "updated_at": "2026-12-25T04:01:30+00:00",
   "videos": [
     {
       "id": "A1gQNsucW10",
@@ -731,11 +731,6 @@
       "id": "9LL22QggjJ0",
       "title": "Game Recap: 76ers 103, Grizzlies 97 (Dec. 1)",
       "published": "2026-12-02T05:49:48Z"
-    },
-    {
-      "id": "C985ViyxAQs",
-      "title": "Game Recap: Pacers 124, Cavaliers 107 (Dec. 1)",
-      "published": "2026-12-02T03:53:05Z"
     }
   ],
   "channel_cache": {
