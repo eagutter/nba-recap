@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-26T07:01:14+00:00",
+  "updated_at": "2026-12-26T08:01:20+00:00",
   "videos": [
+    {
+      "id": "1qqAo5aKb4I",
+      "title": "Game Recap: Nuggets 116, Warriors 108 (Dec. 25)",
+      "published": "2026-12-26T07:57:43Z"
+    },
     {
       "id": "wL97XRs26_g",
       "title": "Game Recap: Thunder 114, Timberwolves 107 (Dec. 25)",
@@ -661,11 +666,6 @@
       "id": "io2vIEDdBWY",
       "title": "Game Recap: Heat 125, Wizards 121 (Dec. 3)",
       "published": "2026-12-04T04:23:21Z"
-    },
-    {
-      "id": "Lw5kYO1OhSM",
-      "title": "Game Recap: Timberwolves 124, Clippers 122 (Dec. 2)",
-      "published": "2026-12-03T07:49:40Z"
     }
   ],
   "channel_cache": {
@@ -673,6 +673,11 @@
     "checked_at": "2026-12-26T03:01:18+00:00"
   },
   "nightly_recaps": {
+    "2026-12-25": {
+      "id": "rn7lrKwNgVo",
+      "title": "NBA's Nightly Recap | December 25, 2026",
+      "published": "2026-12-26T07:51:52Z"
+    },
     "2026-12-23": {
       "id": "kvCo_uhSAeo",
       "title": "NBA's Nightly Recap | December 23, 2026",
@@ -781,5 +786,5 @@
     "checked_at": "2026-12-25T23:54:08+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-26T05:01:15+00:00"
+  "nightly_updated_at": "2026-12-26T08:01:20+00:00"
 }
