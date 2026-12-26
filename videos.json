@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-26T03:01:18+00:00",
+  "updated_at": "2026-12-26T05:01:15+00:00",
   "videos": [
     {
       "id": "0rXYZPjskcc",
@@ -696,21 +696,6 @@
       "id": "whXcJp2UxjM",
       "title": "Game Recap: Pacers 127, Hawks 119 (Dec. 2)",
       "published": "2026-12-03T05:27:17Z"
-    },
-    {
-      "id": "L-4Aedy3hdI",
-      "title": "Game Recap: Celtics 105, Hornets 99 (Dec. 2)",
-      "published": "2026-12-03T04:13:06Z"
-    },
-    {
-      "id": "_HPoNe9UmBE",
-      "title": "Game Recap: 76ers 119, Nuggets 103 (Dec. 2)",
-      "published": "2026-12-03T04:12:50Z"
-    },
-    {
-      "id": "dI8R1Loi8_U",
-      "title": "Game Recap: Pistons 97, Grizzlies 89 (Dec. 2)",
-      "published": "2026-12-03T04:12:34Z"
     }
   ],
   "channel_cache": {
@@ -817,11 +802,6 @@
       "id": "9N5FLtbhOmw",
       "title": "NBA's Nightly Recap | December 3, 2026",
       "published": "2026-12-04T07:07:16Z"
-    },
-    "2026-12-02": {
-      "id": "b2yjTfGD2Mo",
-      "title": "NBA's Nightly Recap | December 2, 2026",
-      "published": "2026-12-03T09:00:24Z"
     }
   },
   "nba_channel_cache": {
@@ -831,5 +811,5 @@
     "checked_at": "2026-12-25T23:54:08+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-25T05:01:17+00:00"
+  "nightly_updated_at": "2026-12-26T05:01:15+00:00"
 }
