@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-26T08:01:20+00:00",
+  "updated_at": "2026-12-27T00:01:15+00:00",
   "videos": [
+    {
+      "id": "E3nwLKHqt6A",
+      "title": "Game Recap: Wizards 123, Trail Blazers 113 (Dec. 26)",
+      "published": "2026-12-26T23:19:10Z"
+    },
     {
       "id": "1qqAo5aKb4I",
       "title": "Game Recap: Nuggets 116, Warriors 108 (Dec. 25)",
@@ -783,7 +788,7 @@
     "uploads_playlist_id": "UUWJ2lWNubArHWmf3FIHbfcQ",
     "recap_playlist_id": "PLaMWIRum7wA0",
     "season": "2026-27",
-    "checked_at": "2026-12-25T23:54:08+00:00",
+    "checked_at": "2026-12-27T00:01:15+00:00",
     "backfill_at": null
   },
   "nightly_updated_at": "2026-12-26T08:01:20+00:00"
