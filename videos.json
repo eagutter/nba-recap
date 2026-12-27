@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-27T04:01:11+00:00",
+  "updated_at": "2026-12-27T05:01:18+00:00",
   "videos": [
+    {
+      "id": "bx8iU2clB6w",
+      "title": "Game Recap: Magic 94, Raptors 84 (Dec. 26)",
+      "published": "2026-12-27T04:04:18Z"
+    },
     {
       "id": "U39rVNIcFSw",
       "title": "Game Recap: Nets 113, Pelicans 110 (Dec. 26)",
@@ -681,11 +686,6 @@
       "id": "tGG19ldj_jo",
       "title": "Game Recap: Cavaliers 116, Bulls 104 (Dec. 3)",
       "published": "2026-12-04T05:25:25Z"
-    },
-    {
-      "id": "io2vIEDdBWY",
-      "title": "Game Recap: Heat 125, Wizards 121 (Dec. 3)",
-      "published": "2026-12-04T04:23:21Z"
     }
   ],
   "channel_cache": {
@@ -792,11 +792,6 @@
       "id": "3D3W9K5H_YY",
       "title": "NBA's Nightly Recap | December 4, 2026",
       "published": "2026-12-05T07:07:25Z"
-    },
-    "2026-12-03": {
-      "id": "9N5FLtbhOmw",
-      "title": "NBA's Nightly Recap | December 3, 2026",
-      "published": "2026-12-04T07:07:16Z"
     }
   },
   "nba_channel_cache": {
@@ -806,5 +801,5 @@
     "checked_at": "2026-12-27T00:01:15+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-26T08:01:20+00:00"
+  "nightly_updated_at": "2026-12-27T05:01:18+00:00"
 }
