@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-27T02:01:11+00:00",
+  "updated_at": "2026-12-27T04:01:11+00:00",
   "videos": [
+    {
+      "id": "U39rVNIcFSw",
+      "title": "Game Recap: Nets 113, Pelicans 110 (Dec. 26)",
+      "published": "2026-12-27T03:56:23Z"
+    },
     {
       "id": "KbH8OQNaOjA",
       "title": "Game Recap: Pacers 118, Jazz 114 (Dec. 26)",
@@ -685,7 +690,7 @@
   ],
   "channel_cache": {
     "uploads_playlist_id": "UULd4dSmXdrJykO_hgOzbfPw",
-    "checked_at": "2026-12-26T03:01:18+00:00"
+    "checked_at": "2026-12-27T04:01:11+00:00"
   },
   "nightly_recaps": {
     "2026-12-25": {
