@@ -1,7 +1,12 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-28T04:01:12+00:00",
+  "updated_at": "2026-12-28T05:01:21+00:00",
   "videos": [
+    {
+      "id": "p7KfcOLH_KU",
+      "title": "Game Recap: Nuggets 125, Pacers 102 (Dec. 27)",
+      "published": "2026-12-28T04:49:57Z"
+    },
     {
       "id": "q8evJ0wNv-I",
       "title": "Game Recap: Spurs 132, Hawks 96 (Dec. 27)",
@@ -726,11 +731,6 @@
       "id": "yJa4WZLVSN4",
       "title": "Game Recap: Spurs 129, Mavericks 122 (Dec. 4)",
       "published": "2026-12-05T07:19:09Z"
-    },
-    {
-      "id": "Gk83Vxm-sTM",
-      "title": "Game Recap: Hawks 107, 76ers 98 (Dec. 4)",
-      "published": "2026-12-05T04:51:54Z"
     }
   ],
   "channel_cache": {
@@ -837,11 +837,6 @@
       "id": "2Zv2HvJZmVk",
       "title": "NBA's Nightly Recap | December 5, 2026",
       "published": "2026-12-06T07:14:24Z"
-    },
-    "2026-12-04": {
-      "id": "3D3W9K5H_YY",
-      "title": "NBA's Nightly Recap | December 4, 2026",
-      "published": "2026-12-05T07:07:25Z"
     }
   },
   "nba_channel_cache": {
@@ -851,5 +846,5 @@
     "checked_at": "2026-12-28T00:01:20+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-27T08:01:13+00:00"
+  "nightly_updated_at": "2026-12-28T05:01:21+00:00"
 }
