@@ -1,7 +1,32 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-30T04:01:14+00:00",
+  "updated_at": "2026-12-30T05:01:15+00:00",
   "videos": [
+    {
+      "id": "Sgv4N2lzSsU",
+      "title": "Game Recap: Spurs 123, Grizzlies 104 (Dec. 29)",
+      "published": "2026-12-30T04:44:23Z"
+    },
+    {
+      "id": "1ab_R7V4PWM",
+      "title": "Game Recap: Thunder 116, Bucks 104 (Dec. 29)",
+      "published": "2026-12-30T04:36:28Z"
+    },
+    {
+      "id": "PZWJRzCk3B4",
+      "title": "Game Recap: Pacers 120, Clippers 118 (Dec. 29)",
+      "published": "2026-12-30T04:28:19Z"
+    },
+    {
+      "id": "RFOfVaAhE2o",
+      "title": "Game Recap: Hawks 112, Bulls 111 (Dec. 29)",
+      "published": "2026-12-30T04:07:15Z"
+    },
+    {
+      "id": "tc-seLIH8ks",
+      "title": "Game Recap: Hornets 102, Magic 79 (Dec. 29)",
+      "published": "2026-12-30T04:00:09Z"
+    },
     {
       "id": "vkxiTZ4lQeM",
       "title": "Game Recap: Timberwolves 113, Nuggets 101 (Dec. 28)",
@@ -837,11 +862,6 @@
       "id": "NOLc_kjtspY",
       "title": "NBA's Nightly Recap | December 7, 2026",
       "published": "2026-12-08T07:59:24Z"
-    },
-    "2026-12-06": {
-      "id": "8kXesrclIKA",
-      "title": "NBA's Nightly Recap | December 6, 2026",
-      "published": "2026-12-07T06:21:53Z"
     }
   },
   "nba_channel_cache": {
@@ -851,5 +871,5 @@
     "checked_at": "2026-12-30T01:01:31+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-29T08:01:16+00:00"
+  "nightly_updated_at": "2026-12-30T05:01:15+00:00"
 }
