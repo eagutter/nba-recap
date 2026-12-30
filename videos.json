@@ -1,7 +1,17 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-30T07:01:18+00:00",
+  "updated_at": "2026-12-30T07:50:35+00:00",
   "videos": [
+    {
+      "id": "LdbCbUmcVyM",
+      "title": "Game Recap: Lakers 131, Rockets 113 (Dec. 29)",
+      "published": "2026-12-30T07:27:38Z"
+    },
+    {
+      "id": "5vmV6bOc3fQ",
+      "title": "Game Recap: Trail Blazers 132, Nets 118 (Dec. 29)",
+      "published": "2026-12-30T07:08:03Z"
+    },
     {
       "id": "oWlfLQY_9PM",
       "title": "Game Recap: 76ers 128, Kings 85 (Dec. 29)",
@@ -758,6 +768,11 @@
     "checked_at": "2026-12-30T04:01:14+00:00"
   },
   "nightly_recaps": {
+    "2026-12-29": {
+      "id": "3i0dgNqLFV4",
+      "title": "NBA's Nightly Recap | December 29, 2026",
+      "published": "2026-12-30T07:34:52Z"
+    },
     "2026-12-28": {
       "id": "eyDJzC4d5Y4",
       "title": "NBA's Nightly Recap | December 28, 2026",
@@ -866,5 +881,5 @@
     "checked_at": "2026-12-30T01:01:31+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-30T05:01:15+00:00"
+  "nightly_updated_at": "2026-12-30T07:50:35+00:00"
 }
