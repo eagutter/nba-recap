@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-31T05:01:15+00:00",
+  "updated_at": "2026-12-31T06:01:15+00:00",
   "videos": [
     {
       "id": "LdbCbUmcVyM",
@@ -741,16 +741,6 @@
       "id": "8ChkE4OIJhk",
       "title": "Game Recap: Celtics 111, Hawks 97 (Dec. 8)",
       "published": "2026-12-09T04:02:45Z"
-    },
-    {
-      "id": "ddP0f5GAHcg",
-      "title": "Game Recap: Nets 118, Bulls 91 (Dec. 7)",
-      "published": "2026-12-08T05:23:07Z"
-    },
-    {
-      "id": "xpssCu1nlqQ",
-      "title": "Game Recap: Warriors 120, Pelicans 119 (Dec. 7)",
-      "published": "2026-12-08T05:22:29Z"
     }
   ],
   "channel_cache": {
