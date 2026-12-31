@@ -1,6 +1,6 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2026-12-30T07:50:35+00:00",
+  "updated_at": "2026-12-31T05:01:15+00:00",
   "videos": [
     {
       "id": "LdbCbUmcVyM",
@@ -751,16 +751,6 @@
       "id": "xpssCu1nlqQ",
       "title": "Game Recap: Warriors 120, Pelicans 119 (Dec. 7)",
       "published": "2026-12-08T05:22:29Z"
-    },
-    {
-      "id": "0yBioZghxWI",
-      "title": "Game Recap: Raptors 117, Hornets 111 (Dec. 7)",
-      "published": "2026-12-08T04:41:00Z"
-    },
-    {
-      "id": "e8bIw1PeXng",
-      "title": "Game Recap: Pacers 138, Heat 110  (Dec. 7)",
-      "published": "2026-12-08T04:21:41Z"
     }
   ],
   "channel_cache": {
@@ -867,11 +857,6 @@
       "id": "y1bfNXFB3EY",
       "title": "NBA's Nightly Recap | December 8, 2026",
       "published": "2026-12-09T07:02:34Z"
-    },
-    "2026-12-07": {
-      "id": "NOLc_kjtspY",
-      "title": "NBA's Nightly Recap | December 7, 2026",
-      "published": "2026-12-08T07:59:24Z"
     }
   },
   "nba_channel_cache": {
@@ -881,5 +866,5 @@
     "checked_at": "2026-12-31T02:01:19+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2026-12-30T07:50:35+00:00"
+  "nightly_updated_at": "2026-12-31T05:01:15+00:00"
 }
