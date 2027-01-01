@@ -1,7 +1,22 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2027-01-01T05:01:09+00:00",
+  "updated_at": "2027-01-01T08:01:08+00:00",
   "videos": [
+    {
+      "id": "C2npEtMZqzU",
+      "title": "Game Recap: Suns 121, Knicks 102 (Dec. 31)",
+      "published": "2027-01-01T07:39:04Z"
+    },
+    {
+      "id": "9LMVu2eXBX0",
+      "title": "Game Recap: Lakers 116, Pelicans 111 (Dec. 31)",
+      "published": "2027-01-01T07:37:59Z"
+    },
+    {
+      "id": "BUuN8VJKXEk",
+      "title": "Game Recap: Thunder 114, Heat 109 (Dec. 31)",
+      "published": "2027-01-01T07:36:42Z"
+    },
     {
       "id": "dpL6ui-5Y4Q",
       "title": "Game Recap: Nets 129, Kings 105 (Dec. 31)",
@@ -791,11 +806,6 @@
       "id": "MPACvn6PsGo",
       "title": "Game Recap: Pistons 110, 76ers 93 (Dec. 10)",
       "published": "2026-12-11T04:21:26Z"
-    },
-    {
-      "id": "PVMAE5az-RY",
-      "title": "Game Recap: Spurs 109, Grizzlies 91 (Dec. 8)",
-      "published": "2026-12-09T07:57:02Z"
     }
   ],
   "channel_cache": {
@@ -806,7 +816,7 @@
     "2026-12-31": {
       "id": "tVmwC-ORBSs",
       "title": "NBA's Nightly Recap | December 31, 2026",
-      "published": "2027-01-01T06:02:07Z"
+      "published": "2027-01-01T07:08:04Z"
     },
     "2026-12-30": {
       "id": "vaqYq6vmN9k",
@@ -916,5 +926,5 @@
     "checked_at": "2027-01-01T03:01:15+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2027-01-01T07:01:25+00:00"
+  "nightly_updated_at": "2027-01-01T08:01:08+00:00"
 }
