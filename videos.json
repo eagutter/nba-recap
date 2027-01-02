@@ -1,7 +1,37 @@
 {
   "channel": "Motion Station",
-  "updated_at": "2027-01-01T08:01:08+00:00",
+  "updated_at": "2027-01-02T08:01:04+00:00",
   "videos": [
+    {
+      "id": "ZhLEddXP4GY",
+      "title": "Game Recap: Celtics 121, Jazz 107 (Jan. 1)",
+      "published": "2027-01-02T07:47:47Z"
+    },
+    {
+      "id": "MO8QMcnzYWU",
+      "title": "Game Recap: Mavericks 114, Rockets 104 (Jan. 1)",
+      "published": "2027-01-02T07:47:46Z"
+    },
+    {
+      "id": "OUcG9Hw0vdA",
+      "title": "Game Recap: Raptors 130, Clippers 95 (Jan. 1)",
+      "published": "2027-01-02T07:47:44Z"
+    },
+    {
+      "id": "GSvrtlHU1w0",
+      "title": "Game Recap: 7ers 113, Bucks 101 (Jan. 1)",
+      "published": "2027-01-02T07:47:42Z"
+    },
+    {
+      "id": "j_bYD0_yVjw",
+      "title": "Game Recap: Pistons 119, Magic 104  (Jan. 1)",
+      "published": "2027-01-02T07:47:40Z"
+    },
+    {
+      "id": "az-L1GyeHAA",
+      "title": "Game Recap: Spurs 120, Wizards 101 (Jan. 1)",
+      "published": "2027-01-02T07:47:38Z"
+    },
     {
       "id": "C2npEtMZqzU",
       "title": "Game Recap: Suns 121, Knicks 102 (Dec. 31)",
@@ -813,6 +843,11 @@
     "checked_at": "2027-01-02T06:01:08+00:00"
   },
   "nightly_recaps": {
+    "2027-01-01": {
+      "id": "VLoOXjgOePA",
+      "title": "NBA's Nightly Recap | January 1, 2027",
+      "published": "2027-01-02T07:18:51Z"
+    },
     "2026-12-31": {
       "id": "tVmwC-ORBSs",
       "title": "NBA's Nightly Recap | December 31, 2026",
@@ -926,5 +961,5 @@
     "checked_at": "2027-01-02T03:22:17+00:00",
     "backfill_at": null
   },
-  "nightly_updated_at": "2027-01-01T08:01:08+00:00"
+  "nightly_updated_at": "2027-01-02T08:01:04+00:00"
 }
